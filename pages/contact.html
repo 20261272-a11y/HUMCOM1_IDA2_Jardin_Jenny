@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - The Little Oven</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="contact-page">
+
+<!-- NAVIGATION BAR -->
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <img src="assets/images/logo.png" alt="">
+        <span>JARDIN BAKERY</span>
+    </a>
+    <nav aria-label="Main">
+        <a href="../index.html">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="menu.html">OUR MENU</a>
+        <a href="location.html">OUR LOCATIONS</a>
+        <a href="promotion.html">PROMOTION</a>
+        <a href="tips.html">BAKING TIPS</a>
+        <a href="contact.html" aria-current="page">CONTACT US</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="contact-hero">
+        <div class="contact-info">
+            <h1><span>CONTACT</span><br>US</h1>
+            <ul>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l3 5-2 2c1 2 3 4 5 5l2-2 5 3-2 3C10 21 3 12 4 6z"/></svg><a href="tel:+1234567890">+123-456-7890</a></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>WWW.THELITTLEOVEN.COM</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg><a href="mailto:hello@thelittleoven.com">HELLO@THELITTLEOVEN.COM</a></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>123 ANYWHERE ST., ANY CITY, ST 12345</span></li>
+            </ul>
+        </div>
+        <img src="../images/pretzel.jpg" alt="Assorted artisan breads and pretzels">
+    </section>
+
+    <section class="inquiry">
+        <form action="mailto:hello@thelittleoven.com" method="post" enctype="text/plain">
+            <h2>SEND US A MESSAGE</h2>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="Name" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="Email" autocomplete="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="Message" rows="5" required></textarea>
+            <button class="button" type="submit">SEND MESSAGE</button>
+        </form>
+    </section>
+</main>
+
+</body>
+</html>
